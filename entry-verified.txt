@@ -1,0 +1,4 @@
+I told my plants I'm going on holiday and now they're thriving out of spite.
+sha256: bb765da0ba303776264e25c74e22f1fcf2e98df19ce0d97d148d84987e103c9f
+chars: 76
+determinism: IDENTIK (2 runs)
